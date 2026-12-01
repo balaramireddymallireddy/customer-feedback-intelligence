@@ -153,7 +153,7 @@ customer-feedback-intelligence/
 Balarami Reddy Mallireddy
 MSc Applied AI and Data Science, Southampton Solent University (Distinction, 79.6%)
 GitHub: https://github.com/balaramireddymallireddy
-LinkedIn: https://linkedin.com/in/balarami-reddy-mallireddy-796987230
+LinkedIn: https://linkedin.com/in/balarami-reddy-mallireddy
 
 ---
 
